@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Practice41</string>
+    <string name="enter_name_prompt">Введите имя:</string>
+    <string name="your_name_hint">Ваше имя</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="ok_button">ОК</string>
+</resources>
